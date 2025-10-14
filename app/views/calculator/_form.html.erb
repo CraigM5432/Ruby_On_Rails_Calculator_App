@@ -1,0 +1,24 @@
+
+<%= form_with url: '/sum', local: true, data: {turbo: false} do %>
+    <%= text_field_tag :number1, nil, placeholder: "First Number" %>
+    <%= text_field_tag :number2, nil, placeholder: "Second Number"%>
+    <%= submit_tag "+" %>
+<% end %>
+
+<%= form_with url: '/subtract', local: true, data: {turbo: false} do %>
+    <%= text_field_tag :number1, nil, placeholder: "First Number" %>
+    <%= text_field_tag :number2, nil, placeholder: "Second Number" %>
+    <%= submit_tag "-" %>
+<% end %>
+
+<%= form_with url: '/multiply', local: true, data: {turbo: false} do %>
+    <%= text_field_tag :number1, nil, placeholder: "First Number" %>
+    <%= text_field_tag :number2, nil, placeholder: "Second number" %>
+    <%= submit_tag "x" %>
+<% end %>
+
+<%= form_with url: '/divide', local: true, data: {turbo: false} do%>
+    <%= text_field_tag :number1, nil, placeholder: "First Number" %>
+    <%= text_field_tag :number2, nil, placeholder: "Second Number" %>
+    <%= submit_tag "÷" %>
+<% end %>
